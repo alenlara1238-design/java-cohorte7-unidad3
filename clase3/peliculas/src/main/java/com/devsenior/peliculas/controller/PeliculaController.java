@@ -1,4 +1,4 @@
-package com.devsenior.peliculas;
+package com.devsenior.peliculas.controller;
 
 import java.util.List;
 

@@ -24,6 +24,12 @@ public class Usuario {
         this.rol = rol;
     }
 
+    public Usuario(String username, String password, String rol) {
+        this.username = username;
+        this.password = password;
+        this.rol = rol;
+    }
+
     public Long getId() {
         return id;
     }
